@@ -1,9 +1,7 @@
-## MondoSpedizioni 👋
+# MondoSpedizioni
 
-**Azienda**
+[👨🏼‍💼 Chi Siamo](https://github.com/mondospedizioni/.github/wiki/Chi-Siamo)
 
-👨🏼‍💼 Chi siamo
-
-👩‍💻 Lavora con noi
+[👩‍💻 Lavora con noi](https://github.com/mondospedizioni/.github/wiki/Lavora-con-noi)
 
 
