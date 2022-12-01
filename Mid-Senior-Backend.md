@@ -20,15 +20,22 @@ La figura quindi:
 
 # Team
 Il Team Tech è di nuova costituzione con diverse competenze di alto livello. Stiamo riprogettando per intero il backend ed il frontend (compreso la nuova visual identity dell’azienda).
+
 Abbiamo un’organizzazione orizzontale (non piramidale) e ci sforziamo di essere il più autonomi possibili. 
+
 Siamo focalizzati sulla metodologia Lean.
+
 Il team lavora con pipeline, CI, test unitari e funzionali.
 
 # Architettura
 Il backend è API first (RESTful), in PHP 8.x e Symfony con metodologia DDD.
+
 Siamo in piena transizione da un’architettura legacy on-premise ad AWS, lavorando con Terraform per la costruzione.
+
 Abbiamo adottato PHP come linguaggio di riferimento, ma abbiamo alcuni servizi in Go.
+
 Tutti i nostri nuovi ambienti sono realizzati utilizzando docker, sia per lo sviluppo che per la produzione. 
+
 Sperimentiamo nuove tecnologie ed il cambiamento e l’innovazione è alla base della filosofia del nostro nuovo team.
 
 # Requisiti basilari
