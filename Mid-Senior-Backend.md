@@ -6,7 +6,7 @@ In **MondoSpedizioni** siamo alla ricerca di una *figura con esperienza* da inse
 
 **Livello:** Mid/Senior
 
-**Competenze:** OOP, DDD, CQRS, Clean Code, Design Pattern, Testing
+**Competenze:** OOP, DDD, Clean Code, Design Pattern, Testing
 
 **Sede di lavoro:** Ibrido (60% Smart Working, 40% ufficio Roma zona Portonaccio)
 
