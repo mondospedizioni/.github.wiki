@@ -3,16 +3,20 @@ In **MondoSpedizioni** siamo alla ricerca di una *figura con esperienza* da inse
 # TL;TR
 
 **Linguaggio e Framework:** PHP 8.x e Symfony
+
 **Livello:** Mid/Senior
+
 **Competenze:** OOP, DDD, CQRS, Clean Code, Design Pattern, Testing
+
 **Sede di lavoro:** Ibrido (60% Smart Working, 40% ufficio Roma zona Portonaccio)
+
 **Contratto:** Tempo indeterminato, RAL 30k - 42k (ma con un pò di flessibilità per la persona giusta)
 
 # Lavoro
 La figura quindi:
-si dedicherà alla progettazione dei nuovi servizi api con l’obiettivo di dismettere il legacy in breve tempo;
-dovrà sviluppare codice di alta qualità comprensivi di test;
-lavorerà in smart working per il 60% del tempo, ci vedremo in ufficio qualche volta per berci un caffè, fare due chiacchiere, fare pair programming e pranzare tutti assieme;
+- si dedicherà alla progettazione dei nuovi servizi api con l’obiettivo di dismettere il legacy in breve tempo;
+- dovrà sviluppare codice di alta qualità comprensivi di test;
+- lavorerà in smart working per il 60% del tempo, ci vedremo in ufficio qualche volta per berci un caffè, fare due chiacchiere, fare pair programming e pranzare tutti assieme;
 
 # Team
 Il Team Tech è di nuova costituzione con diverse competenze di alto livello. Stiamo riprogettando per intero il backend ed il frontend (compreso la nuova visual identity dell’azienda).
