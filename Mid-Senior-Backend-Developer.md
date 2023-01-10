@@ -1,10 +1,8 @@
-In **MondoSpedizioni** siamo alla ricerca di una *figura con esperienza* da inserire all’interno del nostro nuovo team tech.
+In **MondoSpedizioni** siamo alla ricerca di una figura da inserire all’interno del nostro nuovo team tech.
 
 # TL;TR
 
 **Linguaggio e Framework:** PHP 8.x e Symfony
-
-**Livello:** Mid/Senior
 
 **Competenze:** OOP, DDD, Clean Code, Design Pattern, Testing
 
