@@ -8,7 +8,7 @@ In **MondoSpedizioni** siamo alla ricerca di una figura da inserire all’intern
 
 **Sede di lavoro:** Ibrido (60% Smart Working, 40% ufficio Roma)
 
-**Contratto:** Tempo indeterminato, RAL 30k - 42k (ma con un pò di flessibilità per la persona giusta)
+**Contratto:** Tempo indeterminato, RAL fino a 42k (ma con un pò di flessibilità per la persona giusta)
 
 # Lavoro
 
