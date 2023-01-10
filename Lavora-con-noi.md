@@ -1,3 +1,5 @@
 Posizioni aperte:
 
-[👾 Mid/Senior Backend Developer](https://github.com/mondospedizioni/.github/wiki/Mid-Senior-Backend-Developer)
+[👾 Backend Developer](https://github.com/mondospedizioni/.github/wiki/Mid-Senior-Backend-Developer)
+
+[🌟 Frontend Developer](https://github.com/mondospedizioni/.github/wiki/Frontend-Developer)
