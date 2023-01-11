@@ -1,4 +1,5 @@
-In **MondoSpedizioni** siamo alla ricerca di una figura da inserire all’interno del nostro nuovo team tech.
+In **MondoSpedizioni** siamo alla ricerca di una figura, _fortemente motivata ed appassionata_, da inserire all’interno del nostro nuovo team tech.
+
 
 # TL;TR
 
@@ -8,7 +9,7 @@ In **MondoSpedizioni** siamo alla ricerca di una figura da inserire all’intern
 
 **Sede di lavoro:** Ibrido (60% Smart Working, 40% ufficio Roma)
 
-**Contratto:** Tempo indeterminato, RAL fino a 42k (ma con un pò di flessibilità per la persona giusta)
+**Contratto:** Tempo indeterminato, RAL da 25k a 42k in base all’esperienza (ma con un pò di flessibilità per la persona giusta).
 
 # Lavoro
 
@@ -24,24 +25,24 @@ Abbiamo un’organizzazione orizzontale (non piramidale) e ci sforziamo di esser
 
 Siamo focalizzati sulla metodologia Lean.
 
-Il team lavora con pipeline, CI, test unitari e funzionali.
-
 # Architettura
 
-Il front-end è basato sul framework **NextJS 13** (sì, siamo early adopters), sfruttando il **SSR** e le pagine **SSG con ISR**, utilizzando il _nostro Design System_ basato su Chakra-UI.
+Siamo in piena transizione da un’architettura legacy; il nuovo nuovo front-end è costruito sul framework _NextJS 13_, sfruttando il _SSR_ e le pagine _SSG_ con _ISR_, utilizzando le State Machines ed il nostro Design System basato su Chakra-UI.
 
-La business logic è delegata alle **State Machine**, con **XState** per facilitare il disaccoppiamento tra il dominio ed il framework.
+Utilizziamo tutti gli strumenti ed i processi disponibili, al fine di ottimizzare il nostro lavoro e la nostra DX. Per questo nei nostri flussi ci sono Pipeline di CI/CD o di Testing.  
 
-Siamo in piena transizione da un’architettura legacy. Sperimentiamo nuove tecnologie ed il cambiamento e l’_innovazione è alla base della filosofia del nostro nuovo team_.
+Sperimentiamo le nuove tecnologie ed il cambiamento e l’innovazione sono alla base della filosofia del nostro nuovo team.
 
 # Requisiti basilari
+
 - Forte attenzione alla qualità del codice, alle prestazioni ed all’architettura: Clean Code e Testing, non sono buzzword ma il cuore del nostro nuovo progetto.
-- Ottima conoscenza di JavaScript/TypeScript
-- Buona conoscenza dei framework React.JS e NextJS
-- Buona conoscenza di GIT
+- Conoscenza di JavaScript/TypeScript
+- Conoscenza dei framework React.JS e NextJS
+- Conoscenza di GIT
 - Grande passione, motivazione e voglia di crescita
 
 # Perché candidarti
+
 - Abbiamo un mercato da rivoluzionare: in un’epoca dove le spedizioni sono diventate il cuore del nostro commercio, anche al dettaglio;
 - Cultura da startup ma in una società consolidata e robusta;
 - Siamo in piena creazione, il tuo contributo sarà determinante!
@@ -49,9 +50,11 @@ Siamo in piena transizione da un’architettura legacy. Sperimentiamo nuove tecn
 - Computer Apple aziendale;
 
 # Come candidarsi
+
 Invia un’email a jobs@mondospedizioni.com con il tuo CV, il link al tuo profilo linkedin e nel caso tu ne sia fornito, il link al tuo account github.
 
 # Iter di assunzione
+
 - Verrà effettuato uno screening delle candidature da parte del CTO e del Lead Front-end
 - Viene organizzato un primo meet di presentazione di 15/20 minuti per una conoscenza iniziale
 - Al candidato che desidera proseguire verrà somministrato un esercizio da fare in autonomia (non richiediamo attività che possano richiedere più di 2-3 ore) con cui presentarsi al colloquio vero e proprio (in presenza o su meet a seconda delle disponibilità del candidato)
@@ -59,7 +62,7 @@ Invia un’email a jobs@mondospedizioni.com con il tuo CV, il link al tuo profil
 
 # Chi siamo
 
-MondoSpedizioni è leader a livello nazionale nel mercato dei servizi di spedizione online.
+*MondoSpedizioni* è leader a livello nazionale nel mercato dei servizi di spedizione online.
 
 Fondata nel 2002, la nostra azienda offre servizi di spedizione online dei maggiori corrieri. I punti di forza che guidano il successo dell’azienda sono il servizio clienti in house, la qualità del servizio offerto, l’attenzione al cliente attraverso il contatto diretto e la ricerca della semplicità nella fruizione dei servizi.
 La nostra azienda è in veloce e continua crescita e per questo stiamo ampliando il reparto tech con diverse nuove figure.
